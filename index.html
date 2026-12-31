@@ -68,6 +68,8 @@ nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--gold)}
 .book .cover b{font-family:Cardo,serif;font-weight:400;font-size:34px;color:var(--gold);text-shadow:0 2px 12px #000}
 .book .cover small{font-size:14px;letter-spacing:.2em;color:var(--ink);text-shadow:0 2px 8px #000}
 .buy{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 10px}
+.author{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px;align-items:center;margin-top:64px}
+.author img{width:100%;max-width:440px;height:auto;display:block;margin:0 auto;border-radius:8px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px var(--line)}
 .en{font-size:15px;color:var(--soft)}
 </style>
 <section id="livro"><div class="w book">
@@ -75,13 +77,23 @@ nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--gold)}
   <div>
     <h2 style="font-size:clamp(30px,4.5vw,42px);margin-bottom:14px">O livro que deu origem a tudo</h2>
     <p><em>Olhar de Órus</em> é o romance de uma separação e de uma volta, inspirado em fatos reais. Foi dele que nasceram a palavra “Novação”, as canções e este curso.</p>
-    <p style="color:var(--soft)">Disponível na Amazon, em e-book Kindle e livro impresso.</p>
+    <p style="color:var(--soft)">Disponível na Amazon em português, inglês e espanhol, em e-book Kindle e livro impresso.</p>
     <div class="buy">
       <a class="btn" href="https://www.amazon.com.br/dp/B0HXDHWS6X">Kindle · Amazon Brasil</a>
       <a class="btn alt" href="https://www.amazon.com/dp/B0HXDHWS6X">Kindle · Amazon EUA</a>
       <a class="btn alt" href="https://www.amazon.com/dp/B0HXDFN3LW">Livro impresso</a>
     </div>
     <p class="en">In English: <a href="https://www.amazon.com/dp/B0HXDCHL4P">Kindle ebook</a> · <a href="https://www.amazon.com/dp/B0HXDTVBXW">Paperback</a></p>
+    <p class="en">En español: <a href="https://www.amazon.com/dp/B0HV6YH9G8">e-book Kindle</a> · <a href="https://www.amazon.com/dp/B0HYCS2YKM">Libro impreso</a></p>
+  </div>
+</div>
+<div class="w author">
+  <img src="autor-freiteano.jpg" width="1080" height="1350" loading="lazy" alt="Freiteano, autor, sorrindo com um exemplar impresso do livro Olhar de Órus na mão">
+  <div>
+    <h2 style="font-size:clamp(30px,4.5vw,42px);margin-bottom:14px">O livro chegou às mãos do autor</h2>
+    <p>Este é Freiteano, compositor e autor de <em>Olhar de Órus</em>, com o exemplar impresso em português.</p>
+    <p style="color:var(--soft)">Ele escreveu o livro, compôs as canções da trilha sonora e narra as aulas do curso.</p>
+    <div class="buy"><a class="btn" href="https://www.amazon.com/dp/B0HXDFN3LW">Quero o livro impresso</a></div>
   </div>
 </div></section>
 
